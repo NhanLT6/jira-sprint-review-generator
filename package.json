@@ -1,0 +1,46 @@
+{
+  "name": "jira-sprint-review-generator",
+  "version": "1.0.0",
+  "description": "Automatically generate Sprint Review agendas from Jira tickets",
+  "main": "dist/index.js",
+  "bin": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build-pkg": "tsc --project tsconfig.cjs.json && npx @yao-pkg/pkg package.json --targets node20-win-x64,node20-macos-x64 --out-path ./executables"
+  },
+  "pkg": {
+    "scripts": [
+      "dist/**/*.js",
+      "node_modules/axios/dist/node/axios.cjs",
+      "node_modules/clipboardy/**/*.js",
+      "node_modules/js-yaml/**/*.js"
+    ],
+    "assets": [
+      "template.txt",
+      "config.sample.yaml"
+    ],
+    "outputPath": "executables",
+    "options": ["--no-warnings"]
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "clipboardy": "^4.0.0",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.0.0",
+    "@yao-pkg/pkg": "^6.7.0",
+    "ts-node": "^10.9.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "jira",
+    "sprint-review",
+    "automation",
+    "agile"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

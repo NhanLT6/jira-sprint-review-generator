@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "target": "es2020",
+    "outDir": "./dist",
+    "declaration": false,
+    "declarationMap": false
+  }
+}

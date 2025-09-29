@@ -1,0 +1,52 @@
+jira:
+  domain: your-company
+  email: your-email@company.com
+  api_token: your-api-token
+  project_key: YOUR_PROJECT
+  sprint_filter:
+    enabled: true
+    current_sprint_only: true
+    # sprint_name: "Sprint 2025-09"
+demos:
+  public:
+    statuses:
+      - QA
+  internal:
+    bugs:
+      statuses:
+        - QA
+      issue_types:
+        - Bug
+        - bug
+    documentation:
+      statuses:
+        - Code Review
+        - Documentation
+      keywords:
+        - research
+        - document
+        - documentation
+        - investigate
+        - analysis
+        - study
+        - proposal
+        - explore
+        - poc
+        - proof of concept
+        - spike
+ignore:
+  ticket_keys:
+    # - "DS-1749"
+    # - "DS-5678"
+  keywords:
+    # - "proof of concept"
+    # - "draft"
+  assignees:
+    # - "Test User"
+output:
+  use_short_names: true
+  show_status: true
+  save_to_file: true
+  copy_to_clipboard: true
+  filename_pattern: sprint-review-{date}.md
+template_file: template.txt
